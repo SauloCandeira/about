@@ -174,6 +174,26 @@
           "DuckDB"
         ]
       }
+    ],
+    "archivedLabel": "Em desenvolvimento",
+    "prev": "Projeto anterior no carrossel",
+    "next": "Próximo projeto no carrossel",
+    "archived": [
+      {
+        "name": "HKTEC",
+        "tag": "Software as a Service",
+        "desc": "Software como serviço, em desenvolvimento."
+      },
+      {
+        "name": "IHK",
+        "tag": "Plataforma de Crowdfunding",
+        "desc": "Plataforma de financiamento coletivo, em desenvolvimento."
+      },
+      {
+        "name": "Orange Eletrics",
+        "tag": "Mobilidade",
+        "desc": "Projeto de mobilidade elétrica, em desenvolvimento."
+      }
     ]
   },
   "skills": {
@@ -338,7 +358,8 @@
     "tcc": {
       "label": "TCC · Técnico em Agrimensura · CPET · 2026",
       "title": "Fotogrametria com drone de baixo custo e GPS de navegação no levantamento preliminar de pequena propriedade rural: estudo de caso da Chácara 1-A",
-      "desc": "Avaliei o uso de um drone DJI Mini 2, de um GPS Garmin eTrex 20 e de ferramentas de geoprocessamento (AutoCAD, QGIS e WebODM) para representar uma chácara em Santo Antônio do Descoberto (GO). Com 170 fotos aéreas, gerei três ortomosaicos; no de 60 m (2,13 cm por pixel), os cinco alvos ficaram a 1,51 m–3,12 m das coordenadas registradas. O fluxo serviu para planejamento e representação preliminar, e o trabalho mostra o que ainda é preciso para comprovar precisão topográfica."
+      "desc": "Avaliei o uso de um drone DJI Mini 2, de um GPS Garmin eTrex 20 e de ferramentas de geoprocessamento (AutoCAD, QGIS e WebODM) para representar uma chácara em Santo Antônio do Descoberto (GO). Com 170 fotos aéreas, gerei três ortomosaicos; no de 60 m (2,13 cm por pixel), os cinco alvos ficaram a 1,51 m–3,12 m das coordenadas registradas. O fluxo serviu para planejamento e representação preliminar, e o trabalho mostra o que ainda é preciso para comprovar precisão topográfica.",
+      "button": "Ver TCC (PDF)"
     }
   },
   "about": {
@@ -388,6 +409,7 @@
         "bullets": [
           "Plugin MCP que leva o PlanetGeo para dentro do ChatGPT e do Claude, em produção num cliente",
           "Implantação no cliente, no estilo Forward Deployed Engineer: produto instalado no servidor do cliente e integrado ao fluxo da equipe",
+          "Estruturas para rodar IA localmente, sem depender de serviços na nuvem",
           "Agentes e workflows com LangGraph (OrkestrAI)",
           "RAG com busca híbrida: vetorial, texto em português e grafo",
           "Grafo de conhecimento em Neo4j com ~53 mil nós e ~112 mil relações",
@@ -405,6 +427,28 @@
           "pandas",
           "DuckDB",
           "Sentinel-2"
+        ]
+      },
+      {
+        "name": "Eletrônica e IoT",
+        "summary": "Projetos de hardware do circuito ao protótipo físico, unindo eletrônica, firmware, impressão 3D e software.",
+        "bullets": [
+          "Técnico em Eletrônica (ETB) e Eletrotécnica em andamento (CPET)",
+          "Projetos com ESP32, LoRa/LoRaWAN e placas de circuito próprias",
+          "Rastreador de gado com ESP32 e sensores LoRa (projeto pessoal)",
+          "Controle de acesso com ESP32 e RFID",
+          "Controladora de motores elétricos",
+          "Máquina que transforma garrafa PET em filamento para impressão 3D",
+          "Impressão 3D (FDM e resina) e drones"
+        ],
+        "stack": [
+          "ESP32",
+          "LoRaWAN",
+          "RFID",
+          "C++",
+          "PCB",
+          "Impressão 3D",
+          "Drones"
         ]
       }
     ]

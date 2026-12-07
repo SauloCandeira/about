@@ -174,6 +174,26 @@
           "DuckDB"
         ]
       }
+    ],
+    "archivedLabel": "In development",
+    "prev": "Previous project in carousel",
+    "next": "Next project in carousel",
+    "archived": [
+      {
+        "name": "HKTEC",
+        "tag": "Software as a Service",
+        "desc": "Software-as-a-service project, in development."
+      },
+      {
+        "name": "IHK",
+        "tag": "Crowdfunding platform",
+        "desc": "Crowdfunding platform, in development."
+      },
+      {
+        "name": "Orange Eletrics",
+        "tag": "Mobility",
+        "desc": "Electric mobility project, in development."
+      }
     ]
   },
   "skills": {
@@ -338,7 +358,8 @@
     "tcc": {
       "label": "Final thesis · Surveying Technician · CPET · 2026",
       "title": "Low-cost drone photogrammetry and navigation GPS in the preliminary survey of a small rural property: a case study of Chácara 1-A",
-      "desc": "I evaluated a DJI Mini 2 drone, a Garmin eTrex 20 GPS receiver and geospatial tools (AutoCAD, QGIS and WebODM) to map a small property in Santo Antônio do Descoberto, Goiás. From 170 aerial photos I produced three orthomosaics; on the 60 m one (2.13 cm per pixel), the five targets were 1.51 m to 3.12 m from the recorded coordinates. The workflow supported planning and a preliminary representation, and the study shows what is still needed to prove topographic accuracy."
+      "desc": "I evaluated a DJI Mini 2 drone, a Garmin eTrex 20 GPS receiver and geospatial tools (AutoCAD, QGIS and WebODM) to map a small property in Santo Antônio do Descoberto, Goiás. From 170 aerial photos I produced three orthomosaics; on the 60 m one (2.13 cm per pixel), the five targets were 1.51 m to 3.12 m from the recorded coordinates. The workflow supported planning and a preliminary representation, and the study shows what is still needed to prove topographic accuracy.",
+      "button": "View thesis (PDF, Portuguese)"
     }
   },
   "about": {
@@ -388,6 +409,7 @@
         "bullets": [
           "MCP plugin that brings PlanetGeo into ChatGPT and Claude, in production at a client",
           "Client deployment, Forward Deployed Engineer style: product installed on the client's server and integrated into the team's workflow",
+          "Setups to run AI locally, without depending on cloud services",
           "Agents and workflows with LangGraph (OrkestrAI)",
           "RAG with hybrid search: vector, Portuguese full text and graph",
           "Knowledge graph in Neo4j with ~53k nodes and ~112k relationships",
@@ -405,6 +427,28 @@
           "pandas",
           "DuckDB",
           "Sentinel-2"
+        ]
+      },
+      {
+        "name": "Electronics & IoT Developer",
+        "summary": "Hardware projects from circuit to physical prototype, combining electronics, firmware, 3D printing and software.",
+        "bullets": [
+          "Electronics Technician (ETB) and Electrical Technician in progress (CPET)",
+          "Projects with ESP32, LoRa/LoRaWAN and my own circuit boards",
+          "Livestock tracker with ESP32 and LoRa sensors (personal project)",
+          "Access control with ESP32 and RFID",
+          "Electric motor controller",
+          "Machine that turns PET bottles into 3D printer filament",
+          "3D printing (FDM and resin) and drones"
+        ],
+        "stack": [
+          "ESP32",
+          "LoRaWAN",
+          "RFID",
+          "C++",
+          "PCB",
+          "3D printing",
+          "Drones"
         ]
       }
     ]
