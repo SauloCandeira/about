@@ -43,7 +43,7 @@ Documento-base para a landing page / portfólio. É a **fonte única da verdade*
 - Dados pessoais sensíveis todos os dias: campos criptografados, políticas de acesso, nenhum dado pessoal em logs.
 
 ### Condomínio Dedicado — Programador Full Stack (jun/2021 – jan/2025)
-- Promovido de estagiário de suporte de TI a desenvolvedor; cerca de 3 anos como desenvolvedor. **Nunca usar "júnior".**
+- Promovido de estagiário de suporte de TI a desenvolvedor; cerca de 3 anos como desenvolvedor. **Nunca usar "júnior" nos textos (só os PDFs dos currículos mantêm).**
 - Experiência principal: PHP e Laravel (~3 anos). APIs REST e microsserviços na AWS com Laravel, PostgreSQL e Node.js.
 - Sistema de controle de acesso para condomínios: uma API Laravel alimentava web e mobile; serviços no servidor de cada cliente enviavam eventos de acesso à API; a API os colocava numa fila AWS SQS; uma função Lambda lia a fila e enviava notificações aos usuários. Atuou principalmente na API e no sistema de sincronização.
 - Integrou um leitor de acesso que usa a foto da pessoa: novo fluxo quando o servidor do cliente usava esse equipamento, com a mesma foto sincronizada em todos os sistemas, a partir do servidor do cliente ou da web.
@@ -221,11 +221,10 @@ Fonte: currículos 2027 (PT e EN), confirmados um contra o outro.
 
 **Decidido:** o site é para o público do Brasil e do exterior, em PT e EN, com os dois currículos.
 
-1. Os currículos dizem "Júnior"/"Junior", mas o perfil pede para nunca usar "júnior". Qual vale?
-2. O site diz Brasília; o perfil diz Valparaíso de Goiás. Usar "Brasília, DF" (como nos currículos)?
-3. Manter os serviços imobiliários e de eletrônica no site?
-4. Pode publicar o PDF do TCC e links do PlanetGeo, OrkestrAI e Rola Depois (site, demo, vídeo)?
-5. HKTEC, IHK e Orange Eletrics: remover ou atualizar?
+1. O site diz Brasília; o perfil diz Valparaíso de Goiás. Usar "Brasília, DF" (como nos currículos)?
+2. Manter os serviços imobiliários e de eletrônica no site?
+3. Pode publicar o PDF do TCC e links do PlanetGeo, OrkestrAI e Rola Depois (site, demo, vídeo)?
+4. HKTEC, IHK e Orange Eletrics: remover ou atualizar?
 
 ---
 
@@ -241,6 +240,6 @@ Os dois têm o mesmo conteúdo (contato, habilidades, experiência, projetos, fo
 | Local | Brasília, DF · (61) 98137-4279 | Brasília, Brazil · +55 61 98137-4279 |
 
 Pontos que divergem do perfil (seção 1–6) e precisam de decisão:
-- Os dois currículos usam "Júnior"/"Junior" (G4F e Condomínio Dedicado); o perfil diz para nunca usar.
+- **Decidido:** os PDFs continuam com "Júnior"/"Junior" como estão. Em todo o resto (textos do site, LinkedIn, bio, materiais) o Saulo **não** se apresenta mais como júnior.
 - Os currículos citam C++, LoRaWAN, Parquet e R, que não aparecem no perfil. São fatos do próprio Saulo, então valem para o site.
 - Os currículos trazem Técnico em Eletrotécnica (CPET, 2027), que não está no perfil.
