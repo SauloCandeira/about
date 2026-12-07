@@ -3,3 +3,4 @@ export interface ProjectItem { name: string; tag: string; desc: string; stack: s
 export interface SkillGroup { name: string; items: string[] }
 export interface EducationItem { course: string; school: string; period?: string; status?: string }
 export interface EducationGroup { name: string; items: EducationItem[] }
+export interface RoleItem { name: string; summary: string; bullets: string[]; stack: string[] }
