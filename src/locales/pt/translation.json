@@ -1,15 +1,22 @@
 {
   "founderCard": {
     "name": "Saulo Candeira",
-    "position": "Desenvolvedor de Software e Eletrônica",
-    "description": "Tenho formação em gestão, tecnologia e idiomas, e sou dedicado ao desenvolvimento de software e eletrônica. Busco integrar o mundo dos softwares, impressão 3D e eletrônica para criar inovações tecnológicas. Atuo como programador e, no meu tempo livre, desenvolvo principalmente integrações de placas programáveis com motores elétricos para máquinas CNC, patinetes, bicicletas e drones.",
+    "position": "Desenvolvedor Full Stack · Software, Dados e IA",
+    "location": "Brasília, DF · GMT-3",
+    "description": "Desenvolvedor full stack com mais de 6 anos de experiência, incluindo estágios. Trabalho com Python, C#/.NET, PHP/Laravel, Angular, React e PostgreSQL, e construo produtos de IA com LLMs, RAG, agentes e MCP. Hoje desenvolvo sistemas para o governo na G4F, 100% remoto, e mantenho meus próprios produtos, como o PlanetGeo.",
+    "highlights": [
+      "6+ anos de experiência",
+      "IA agêntica com LangGraph",
+      "Grafo de conhecimento com 53 mil nós",
+      "Plugin MCP para ChatGPT e Claude"
+    ],
     "socialLinks": {
       "linkedin": "LinkedIn",
       "github": "GitHub",
-      "resume": "Currículo"
+      "resume": "Currículo (PDF)",
+      "contact": "Fale comigo"
     }
   },
-
   "services": {
     "title": "Serviços",
     "tabs": {
@@ -68,35 +75,281 @@
       }
     }
   },
-
-  "realEstate": {
-    "buySell": {
-      "title": "Compra, Venda e Intermediação",
-      "desc": "Compra, venda e intermediação de imóveis residenciais e comerciais — avaliação de mercado e suporte documental/contratual."
-    },
-    "droneMapping": {
-      "title": "Mapeamento de Áreas com Drone",
-      "desc": "Mapeamento aéreo para levantamento topográfico, inspeção e geração de ortofotos e modelos 3D para projetos e avaliações imobiliárias."
-    },
-    "auctionProperties": {
-      "title": "Imóveis de Leilão",
-      "desc": "Identificação e intermediação em leilões, due diligence e análise de riscos antes da aquisição."
-    },
-    "minhaCasa": {
-      "title": "Minha Casa Minha Vida",
-      "desc": "Orientação e suporte na busca de imóveis e participação em programas habitacionais, com auxílio documental."
-    }
-  },
-
-  "projects": {
-    "title": "Portfólio",
-    "websiteButton": "Website",
-    "scheduleButton": "Cronograma",
-    "comingSoon": "Em breve..."
-  },
-
   "footer": {
     "name": "Saulo Candeira",
     "allRightsReserved": "Todos os direitos reservados"
+  },
+  "nav": {
+    "about": "Sobre",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "education": "Formação",
+    "services": "Serviços",
+    "contact": "Contato",
+    "skip": "Pular para o conteúdo"
+  },
+  "experience": {
+    "title": "Experiência",
+    "items": [
+      {
+        "role": "Desenvolvedor Full Stack",
+        "company": "G4F",
+        "period": "dez/2024 – atual",
+        "bullets": [
+          "Sistemas para o governo brasileiro com C#, .NET, Angular, PHP, PostgreSQL e SQL Server; apps mobile com Ionic.",
+          "Migração de um sistema PHP legado para PHP 8, concluída em passos pequenos com produção estável.",
+          "Otimização de consultas e relatórios lentos; criação de novos relatórios SQL.",
+          "Dados pessoais sensíveis no dia a dia: campos criptografados, políticas de acesso e nenhum dado pessoal em logs.",
+          "Scrum, code review e pull requests pequenos."
+        ]
+      },
+      {
+        "role": "Programador Full Stack",
+        "company": "Condomínio Dedicado",
+        "period": "jun/2021 – jan/2025",
+        "bullets": [
+          "Promovido de estagiário de suporte de TI a desenvolvedor; cerca de 3 anos com PHP e Laravel.",
+          "Sistema de controle de acesso para condomínios: API Laravel para web e mobile, eventos enviados dos servidores dos clientes para uma fila AWS SQS e notificações via Lambda. Atuei principalmente na API e na sincronização.",
+          "Integração de um leitor de acesso por foto, com a mesma foto sincronizada em todos os sistemas.",
+          "Redesign de um sistema do protótipo no Figma, com o designer, até o desenvolvimento do zero; escolhi as tecnologias.",
+          "Front-end web em React e app React Native (iOS e Android, TypeScript) consumindo a API."
+        ]
+      },
+      {
+        "role": "Estagiário de TI",
+        "company": "CGDF",
+        "period": "out/2019 – set/2021",
+        "bullets": [
+          "Dashboards com Python e SQL Server; suporte e infraestrutura de TI."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Produtos que projetei e construí sozinho, com agentes de IA para código. Eu cuido do design, da revisão e do deploy.",
+    "items": [
+      {
+        "name": "PlanetGeo",
+        "tag": "Produto próprio · Geo e IA",
+        "desc": "Georreferenciamento e análise ambiental de imóveis rurais com drone, satélite e IA. Licenciado para uma consultoria ambiental, que usa em produção no próprio servidor: a equipe pergunta no ChatGPT ou no Claude, por um plugin MCP que eu construí, e recebe mapas ambientais e análise de sobreposição CAR × SIGEF. Um mapa que levava horas de trabalho manual agora leva minutos.",
+        "stack": [
+          "Python",
+          "FastAPI",
+          "Flask",
+          "PyQGIS",
+          "GDAL",
+          "Sentinel-2",
+          "MCP",
+          "Docker"
+        ]
+      },
+      {
+        "name": "OrkestrAI",
+        "tag": "Pesquisa · IA agêntica",
+        "desc": "Plataforma de ciência de dados e IA agêntica, projeto de pesquisa em nível de mestrado. Grafo de conhecimento em Neo4j com cerca de 53 mil nós e 112 mil relações, busca híbrida (vetorial, texto em português e grafo) para RAG e workflows com LangGraph.",
+        "stack": [
+          "Python",
+          "FastAPI",
+          "LangGraph",
+          "Neo4j",
+          "RAG",
+          "pytest",
+          "Docker",
+          "GitHub Actions"
+        ]
+      },
+      {
+        "name": "Rola Depois",
+        "tag": "App · Educação",
+        "desc": "App de estudos para concursos públicos, com 4.500 questões ligadas a 48.000 dispositivos legais e ao edital.",
+        "stack": [
+          "Flutter",
+          "NestJS",
+          "Prisma",
+          "PostgreSQL",
+          "React",
+          "Python",
+          "DuckDB"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades",
+    "groups": [
+      {
+        "name": "Linguagens",
+        "items": [
+          "Python",
+          "PHP",
+          "C#",
+          "TypeScript",
+          "JavaScript",
+          "SQL"
+        ]
+      },
+      {
+        "name": "Back-end",
+        "items": [
+          "Laravel",
+          ".NET",
+          "FastAPI",
+          "Flask",
+          "NestJS",
+          "Node.js"
+        ]
+      },
+      {
+        "name": "Front-end e mobile",
+        "items": [
+          "React",
+          "React Native",
+          "Angular",
+          "Ionic",
+          "Flutter"
+        ]
+      },
+      {
+        "name": "Dados e IA",
+        "items": [
+          "LLMs",
+          "RAG",
+          "Embeddings",
+          "LangGraph",
+          "MCP",
+          "Neo4j",
+          "pandas",
+          "ETL",
+          "BI"
+        ]
+      },
+      {
+        "name": "Geo",
+        "items": [
+          "QGIS",
+          "PyQGIS",
+          "GDAL",
+          "Sentinel-2",
+          "NDVI"
+        ]
+      },
+      {
+        "name": "Infraestrutura",
+        "items": [
+          "AWS (SQS, Lambda)",
+          "Docker",
+          "CI/CD",
+          "GitHub Actions",
+          "Nginx",
+          "Linux"
+        ]
+      }
+    ],
+    "aiTitle": "Como uso IA",
+    "ai": "Uso Claude Code e LLMs todos os dias para planejar, codar, testar, revisar e documentar. Trato a saída da IA como rascunho: leio cada mudança, rodo os testes e confiro consultas, segurança e acesso a dados."
+  },
+  "education": {
+    "title": "Formação",
+    "groups": [
+      {
+        "name": "Graduação",
+        "items": [
+          {
+            "course": "Bacharelado em Engenharia de Software",
+            "school": "UniFCV",
+            "period": "2026 – 2028",
+            "status": "Cursando"
+          },
+          {
+            "course": "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+            "school": "Universidade Positivo",
+            "period": "2022 – 2024"
+          },
+          {
+            "course": "Tecnólogo em Gestão de Negócios Imobiliários",
+            "school": "Estácio",
+            "period": "2019 – 2021"
+          }
+        ]
+      },
+      {
+        "name": "Pós-graduação",
+        "items": [
+          {
+            "course": "Engenharia de Dados e IA",
+            "school": "Focus",
+            "period": "2026 – 2027",
+            "status": "Cursando"
+          },
+          {
+            "course": "BI, Big Data e IA",
+            "school": "Focus",
+            "period": "2026 – 2027",
+            "status": "Cursando"
+          },
+          {
+            "course": "Engenharia de Software",
+            "school": "Focus",
+            "period": "2022"
+          }
+        ]
+      },
+      {
+        "name": "Cursos técnicos",
+        "items": [
+          {
+            "course": "Eletrotécnica",
+            "school": "CPET",
+            "period": "2027"
+          },
+          {
+            "course": "Agrimensura",
+            "school": "CPET",
+            "period": "2025 – 2026"
+          },
+          {
+            "course": "Eletrônica",
+            "school": "ETB",
+            "period": "2024 – 2025"
+          },
+          {
+            "course": "Contabilidade",
+            "school": "Senac",
+            "period": "2021 – 2022"
+          }
+        ]
+      },
+      {
+        "name": "Idiomas",
+        "items": [
+          {
+            "course": "Português",
+            "school": "Nativo"
+          },
+          {
+            "course": "Inglês",
+            "school": "Intermediário"
+          }
+        ]
+      }
+    ],
+    "tcc": {
+      "label": "TCC · Técnico em Agrimensura · CPET · 2026",
+      "title": "Fotogrametria com drone de baixo custo e GPS de navegação no levantamento preliminar de pequena propriedade rural: estudo de caso da Chácara 1-A",
+      "desc": "Avaliei o uso de um drone DJI Mini 2, de um GPS Garmin eTrex 20 e de ferramentas de geoprocessamento (AutoCAD, QGIS e WebODM) para representar uma chácara em Santo Antônio do Descoberto (GO). Com 170 fotos aéreas, gerei três ortomosaicos; no de 60 m (2,13 cm por pixel), os cinco alvos ficaram a 1,51 m–3,12 m das coordenadas registradas. O fluxo serviu para planejamento e representação preliminar, e o trabalho mostra o que ainda é preciso para comprovar precisão topográfica."
+    }
+  },
+  "about": {
+    "title": "Fora do código",
+    "text": "Meu home office também é um pequeno laboratório maker: impressoras 3D (FDM e resina), eletrônica com ESP32, LoRa e placas próprias, drones e pequenos trabalhos em metal. Por hobby, desenvolvo um rastreador de gado com ESP32 e sensores LoRa. Gosto de testar as coisas e ver resultado real."
+  },
+  "contact": {
+    "title": "Contato",
+    "text": "Disponível para projetos, oportunidades no Brasil e no exterior, e posições remotas com times dos EUA (GMT-3, com disponibilidade no horário americano).",
+    "email": "E-mail",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
   }
 }

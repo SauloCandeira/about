@@ -1,67 +1,47 @@
-// FounderCard.tsx
-
+// FounderCard.tsx — apresentação principal (hero)
 import React from 'react';
 import './FounderCard.css';
 import img from '../../assets/SauloCandeira.jpg';
 import { useTranslation } from 'react-i18next';
+import { FaLinkedin, FaGithub, FaFilePdf, FaMapMarkerAlt } from 'react-icons/fa';
+import { CONTACT } from '../../config/contact';
 
-interface Founder {
-    linkedin?: string;
-    github?: string;
-    resume?: string;
-}
-
-const FounderCard: React.FC<Founder> = ({ linkedin, github, resume }) => {
+const FounderCard: React.FC = () => {
     const { t, i18n } = useTranslation();
+    const highlights = t('founderCard.highlights', { returnObjects: true }) as string[];
 
-    // Determina o arquivo de currículo com base no idioma
+    // Currículo em PDF conforme o idioma
     const resumeFile = `${import.meta.env.BASE_URL}${
-        i18n.language === 'pt'
+        i18n.language.startsWith('pt')
             ? 'curriculo-saulo-candeira-pt.pdf'
             : 'resume-saulo-candeira-en.pdf'
     }`;
 
     return (
-        <div className="founder-card">
-            <img src={img} alt={t('founderCard.name')} className="founder-image" />
-            <div className="founder-info">
-                <h2>{t('founderCard.name')}</h2>
-                <p className="position">{t('founderCard.position')}</p>
-                <p className="description">{t('founderCard.description')}</p>
+        <section id="top" className="hero">
+            <img src={img} alt={t('founderCard.name')} className="hero__image" />
+            <div className="hero__info">
+                <h1>{t('founderCard.name')}</h1>
+                <p className="hero__position">{t('founderCard.position')}</p>
+                <p className="hero__location"><FaMapMarkerAlt aria-hidden="true" /> {t('founderCard.location')}</p>
+                <p className="hero__description">{t('founderCard.description')}</p>
+                <ul className="hero__highlights">
+                    {highlights.map((h) => <li key={h}>{h}</li>)}
+                </ul>
+                <div className="hero__actions">
+                    <a href={resumeFile} target="_blank" rel="noopener noreferrer" className="btn btn--primary">
+                        <FaFilePdf aria-hidden="true" /> {t('founderCard.socialLinks.resume')}
+                    </a>
+                    <a href="#contact" className="btn btn--ghost">{t('founderCard.socialLinks.contact')}</a>
+                    <a href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn--icon" aria-label="LinkedIn">
+                        <FaLinkedin aria-hidden="true" />
+                    </a>
+                    <a href={CONTACT.github} target="_blank" rel="noopener noreferrer" className="btn btn--icon" aria-label="GitHub">
+                        <FaGithub aria-hidden="true" />
+                    </a>
+                </div>
             </div>
-            <div className="social-links">
-                {linkedin && (
-                    <a
-                        href={linkedin}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="social-icon"
-                    >
-                        {t('founderCard.socialLinks.linkedin')}
-                    </a>
-                )}
-                {github && (
-                    <a
-                        href={github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="social-icon"
-                    >
-                        {t('founderCard.socialLinks.github')}
-                    </a>
-                )}
-                {resume && (
-                    <a
-                        href={resumeFile}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="resume-button"
-                    >
-                        {t('founderCard.socialLinks.resume')}
-                    </a>
-                )}
-            </div>
-        </div>
+        </section>
     );
 };
 

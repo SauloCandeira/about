@@ -4,6 +4,10 @@ import { initReactI18next } from 'react-i18next';
 import enTranslation from './locales/en/translation.json';
 import ptTranslation from './locales/pt/translation.json';
 
+i18n.on('languageChanged', (lng) => {
+  document.documentElement.lang = lng === 'pt' ? 'pt-BR' : 'en';
+});
+
 i18n
   .use(initReactI18next)
   .init({
@@ -15,7 +19,8 @@ i18n
         translation: ptTranslation,
       },
     },
-    lng: 'en', // idioma padrão
+    // Idioma inicial: português para navegadores em pt, inglês para os demais
+    lng: typeof navigator !== 'undefined' && navigator.language?.toLowerCase().startsWith('pt') ? 'pt' : 'en',
     fallbackLng: 'en',
     interpolation: {
       escapeValue: false,

@@ -1,15 +1,22 @@
 {
   "founderCard": {
     "name": "Saulo Candeira",
-    "position": "Software and Electronics Developer",
-    "description": "I have a background in management, technology, and languages, and I am dedicated to software and electronics development. I aim to integrate software, 3D printing, and electronics to create technological innovations. I work as a programmer, and in my spare time, I mainly develop integrations of programmable boards with electric motors for CNC machines, scooters, bicycles, and drones.",
+    "position": "Full Stack Developer · Software, Data and AI",
+    "location": "Brasília, Brazil · GMT-3 · can work U.S. hours",
+    "description": "Full stack developer with 6+ years of experience, including internships. I work with Python, C#/.NET, PHP/Laravel, Angular, React and PostgreSQL, and I build AI products with LLMs, RAG, agents and MCP. Today I build government systems at G4F, 100% remote, and I run my own products, such as PlanetGeo.",
+    "highlights": [
+      "6+ years of experience",
+      "Agentic AI with LangGraph",
+      "Knowledge graph with 53k nodes",
+      "MCP plugin for ChatGPT and Claude"
+    ],
     "socialLinks": {
       "linkedin": "LinkedIn",
       "github": "GitHub",
-      "resume": "Resume"
+      "resume": "Resume (PDF)",
+      "contact": "Get in touch"
     }
   },
-
   "services": {
     "title": "Services",
     "tabs": {
@@ -68,51 +75,281 @@
       }
     }
   },
-
-  "realEstate": {
-    "buySell": {
-      "title": "Buy, Sell and Brokerage",
-      "desc": "Services for buying, selling and brokering residential and commercial properties — market appraisal and legal/document support."
-    },
-    "droneMapping": {
-      "title": "Drone Area Mapping",
-      "desc": "Aerial mapping for topographic surveys, inspections and generation of orthophotos and 3D models for real estate projects and assessments."
-    },
-    "auctionProperties": {
-      "title": "Auction Properties",
-      "desc": "Identification and brokerage of auction opportunities, due diligence and risk analysis prior to purchase."
-    },
-    "minhaCasa": {
-      "title": "Minha Casa Minha Vida",
-      "desc": "Assistance in finding and participating in housing programs, with eligibility guidance and paperwork support."
-    }
-  },
-
-  "prototyping": {
-    "drawing3d": "3D Drawing",
-    "drawing3dDesc": "Create detailed 3D models for a variety of applications.",
-    "3dPrinting": "3D Printing",
-    "3dPrintingDesc": "Turn your digital designs into physical objects with our high-quality 3D printers."
-  },
-
-  "business": {
-    "businessPlan": "Business Plan",
-    "businessPlanDesc": "Develop complete business plans: market analysis, financial modeling and an implementation roadmap to validate opportunities.",
-    "agileMethodology": "Agile Methodologies",
-    "agileMethodologyDesc": "Adoption and training in agile practices (Scrum, Kanban) to increase productivity, collaboration and continuous delivery.",
-    "managementSystem": "Project Management System",
-    "managementSystemDesc": "Implement processes and tools to plan, track and deliver projects with better control and efficiency."
-  },
-
-  "projects": {
-    "title": "Portfolio",
-    "websiteButton": "Website",
-    "scheduleButton": "Schedule",
-    "comingSoon": "Coming soon..."
-  },
-
   "footer": {
     "name": "Saulo Candeira",
     "allRightsReserved": "All rights reserved"
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "services": "Services",
+    "contact": "Contact",
+    "skip": "Skip to content"
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "role": "Full Stack Developer",
+        "company": "G4F",
+        "period": "Dec 2024 – Present",
+        "bullets": [
+          "Systems for the Brazilian government with C#, .NET, Angular, PHP, PostgreSQL and SQL Server; mobile apps with Ionic.",
+          "Upgraded a legacy PHP system to PHP 8, in small steps with production kept stable.",
+          "Optimized slow queries and reports; built new SQL reports.",
+          "Sensitive personal data every day: encrypted fields, access policies and no personal data in logs.",
+          "Scrum, code reviews and small pull requests."
+        ]
+      },
+      {
+        "role": "Full Stack Programmer",
+        "company": "Condomínio Dedicado",
+        "period": "Jun 2021 – Jan 2025",
+        "bullets": [
+          "Promoted from IT support intern to developer; about 3 years with PHP and Laravel.",
+          "Access control system for residential buildings: a Laravel API for web and mobile, access events sent from client servers to an AWS SQS queue and notifications via Lambda. I worked mainly on the API and the sync system.",
+          "Integrated a photo-based access reader, with the same photo synced to every system.",
+          "Redesigned a system from a Figma prototype, built with the designer, to development from scratch; I chose the stack.",
+          "React web front end and React Native app (iOS and Android, TypeScript) consuming the API."
+        ]
+      },
+      {
+        "role": "IT Intern",
+        "company": "CGDF",
+        "period": "Oct 2019 – Sep 2021",
+        "bullets": [
+          "Dashboards with Python and SQL Server; IT support and infrastructure."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Products I designed and built alone, with AI coding agents. I take care of design, review and deploy.",
+    "items": [
+      {
+        "name": "PlanetGeo",
+        "tag": "My product · Geo and AI",
+        "desc": "Georeferencing and environmental analysis of rural properties with drone, satellite and AI. Licensed to an environmental consulting firm, which runs it in production on its own server: their team asks in ChatGPT or Claude, through an MCP plugin I built, and gets environmental maps and land-registry overlap analysis (CAR × SIGEF). A map that took hours of manual work now takes minutes.",
+        "stack": [
+          "Python",
+          "FastAPI",
+          "Flask",
+          "PyQGIS",
+          "GDAL",
+          "Sentinel-2",
+          "MCP",
+          "Docker"
+        ]
+      },
+      {
+        "name": "OrkestrAI",
+        "tag": "Research · Agentic AI",
+        "desc": "Data science and agentic AI platform, a master's-level research project. Knowledge graph in Neo4j with about 53k nodes and 112k relationships, hybrid search (vector, Portuguese full text and graph) for RAG, and workflows with LangGraph.",
+        "stack": [
+          "Python",
+          "FastAPI",
+          "LangGraph",
+          "Neo4j",
+          "RAG",
+          "pytest",
+          "Docker",
+          "GitHub Actions"
+        ]
+      },
+      {
+        "name": "Rola Depois",
+        "tag": "App · Education",
+        "desc": "Study app for civil-service exams, with 4,500 questions linked to 48,000 legal provisions and to the exam syllabus.",
+        "stack": [
+          "Flutter",
+          "NestJS",
+          "Prisma",
+          "PostgreSQL",
+          "React",
+          "Python",
+          "DuckDB"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "groups": [
+      {
+        "name": "Languages",
+        "items": [
+          "Python",
+          "PHP",
+          "C#",
+          "TypeScript",
+          "JavaScript",
+          "SQL"
+        ]
+      },
+      {
+        "name": "Back end",
+        "items": [
+          "Laravel",
+          ".NET",
+          "FastAPI",
+          "Flask",
+          "NestJS",
+          "Node.js"
+        ]
+      },
+      {
+        "name": "Front end and mobile",
+        "items": [
+          "React",
+          "React Native",
+          "Angular",
+          "Ionic",
+          "Flutter"
+        ]
+      },
+      {
+        "name": "Data and AI",
+        "items": [
+          "LLMs",
+          "RAG",
+          "Embeddings",
+          "LangGraph",
+          "MCP",
+          "Neo4j",
+          "pandas",
+          "ETL",
+          "BI"
+        ]
+      },
+      {
+        "name": "Geospatial",
+        "items": [
+          "QGIS",
+          "PyQGIS",
+          "GDAL",
+          "Sentinel-2",
+          "NDVI"
+        ]
+      },
+      {
+        "name": "Infrastructure",
+        "items": [
+          "AWS (SQS, Lambda)",
+          "Docker",
+          "CI/CD",
+          "GitHub Actions",
+          "Nginx",
+          "Linux"
+        ]
+      }
+    ],
+    "aiTitle": "How I use AI",
+    "ai": "I use Claude Code and LLMs every day to plan, code, test, review and document. AI output is a draft: I read every change, run the tests and check queries, security and data access myself."
+  },
+  "education": {
+    "title": "Education",
+    "groups": [
+      {
+        "name": "Degrees",
+        "items": [
+          {
+            "course": "Bachelor's Degree in Software Engineering",
+            "school": "UniFCV",
+            "period": "2026 – 2028",
+            "status": "In progress"
+          },
+          {
+            "course": "Technologist Degree in Systems Analysis and Development",
+            "school": "Universidade Positivo",
+            "period": "2022 – 2024"
+          },
+          {
+            "course": "Technologist Degree in Real Estate Business Management",
+            "school": "Estácio",
+            "period": "2019 – 2021"
+          }
+        ]
+      },
+      {
+        "name": "Postgraduate",
+        "items": [
+          {
+            "course": "Data Engineering and AI",
+            "school": "Focus",
+            "period": "2026 – 2027",
+            "status": "In progress"
+          },
+          {
+            "course": "BI, Big Data and AI",
+            "school": "Focus",
+            "period": "2026 – 2027",
+            "status": "In progress"
+          },
+          {
+            "course": "Software Engineering",
+            "school": "Focus",
+            "period": "2022"
+          }
+        ]
+      },
+      {
+        "name": "Technical courses",
+        "items": [
+          {
+            "course": "Electrical",
+            "school": "CPET",
+            "period": "2027"
+          },
+          {
+            "course": "Surveying",
+            "school": "CPET",
+            "period": "2025 – 2026"
+          },
+          {
+            "course": "Electronics",
+            "school": "ETB",
+            "period": "2024 – 2025"
+          },
+          {
+            "course": "Accounting",
+            "school": "Senac",
+            "period": "2021 – 2022"
+          }
+        ]
+      },
+      {
+        "name": "Languages",
+        "items": [
+          {
+            "course": "Portuguese",
+            "school": "Native"
+          },
+          {
+            "course": "English",
+            "school": "Intermediate"
+          }
+        ]
+      }
+    ],
+    "tcc": {
+      "label": "Final thesis · Surveying Technician · CPET · 2026",
+      "title": "Low-cost drone photogrammetry and navigation GPS in the preliminary survey of a small rural property: a case study of Chácara 1-A",
+      "desc": "I evaluated a DJI Mini 2 drone, a Garmin eTrex 20 GPS receiver and geospatial tools (AutoCAD, QGIS and WebODM) to map a small property in Santo Antônio do Descoberto, Goiás. From 170 aerial photos I produced three orthomosaics; on the 60 m one (2.13 cm per pixel), the five targets were 1.51 m to 3.12 m from the recorded coordinates. The workflow supported planning and a preliminary representation, and the study shows what is still needed to prove topographic accuracy."
+    }
+  },
+  "about": {
+    "title": "Beyond code",
+    "text": "My home office is also a small maker lab: 3D printers (FDM and resin), electronics with ESP32, LoRa and my own circuit boards, drones and small metalwork. As a hobby, I'm building a livestock tracker with ESP32 and LoRa sensors. I like to test things and see real results."
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Open to projects, opportunities in Brazil and abroad, and remote roles with U.S. teams (GMT-3, can work U.S. hours).",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
   }
 }
