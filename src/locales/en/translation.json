@@ -40,7 +40,9 @@
       "vehicleMaintenance": "Electric Vehicle Maintenance",
       "vehicleMaintenanceDesc": "Maintenance services for all types of electric vehicles.",
       "lithiumBatteryRecovery": "Lithium Battery Recovery",
-      "lithiumBatteryRecoveryDesc": "Recovery and reconditioning of lithium batteries to extend their lifespan."
+      "lithiumBatteryRecoveryDesc": "Recovery and reconditioning of lithium batteries to extend their lifespan.",
+      "solarEnergy": "Solar Energy",
+      "solarEnergyDesc": "Solar power systems with panels and batteries, from sizing to assembly."
     },
     "prototyping": {
       "drawing3d": "3D Drawing",
@@ -439,6 +441,7 @@
           "Access control with ESP32 and RFID",
           "Electric motor controller",
           "Machine that turns PET bottles into 3D printer filament",
+          "Solar power systems with panels and batteries",
           "3D printing (FDM and resin) and drones"
         ],
         "stack": [
@@ -447,6 +450,7 @@
           "RFID",
           "C++",
           "PCB",
+          "Solar energy",
           "3D printing",
           "Drones"
         ]

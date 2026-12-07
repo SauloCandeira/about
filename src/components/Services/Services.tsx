@@ -7,7 +7,7 @@ import './Services.css';
 import { useTranslation } from 'react-i18next';
 
 // ícones
-import { FaCode, FaMobileAlt, FaCloud, FaWifi, FaCube, FaPrint, FaBusinessTime, FaProjectDiagram, FaCogs, FaHome, FaMapMarkedAlt, FaGavel, FaHouseUser } from 'react-icons/fa';
+import { FaCode, FaMobileAlt, FaCloud, FaWifi, FaCube, FaPrint, FaBusinessTime, FaProjectDiagram, FaCogs, FaHome, FaMapMarkedAlt, FaGavel, FaHouseUser, FaSolarPanel } from 'react-icons/fa';
 import { GiCharging } from 'react-icons/gi';
 
 const Services: React.FC = () => {
@@ -64,6 +64,11 @@ const Services: React.FC = () => {
               <span className="icon" aria-hidden="true"><GiCharging /></span>
               <h2>{t('services.electronics.lithiumBatteryRecovery')}</h2>
               <p>{t('services.electronics.lithiumBatteryRecoveryDesc')}</p>
+            </div>
+            <div className="service-item">
+              <span className="icon" aria-hidden="true"><FaSolarPanel /></span>
+              <h2>{t('services.electronics.solarEnergy')}</h2>
+              <p>{t('services.electronics.solarEnergyDesc')}</p>
             </div>
           </div>
         </TabPanel>
