@@ -388,6 +388,7 @@
         "bullets": [
           "MCP plugin that brings PlanetGeo into ChatGPT and Claude, in production at a client",
           "Client deployment, Forward Deployed Engineer style: product installed on the client's server and integrated into the team's workflow",
+          "Setups to run AI locally, without depending on cloud services",
           "Agents and workflows with LangGraph (OrkestrAI)",
           "RAG with hybrid search: vector, Portuguese full text and graph",
           "Knowledge graph in Neo4j with ~53k nodes and ~112k relationships",
@@ -405,6 +406,28 @@
           "pandas",
           "DuckDB",
           "Sentinel-2"
+        ]
+      },
+      {
+        "name": "Electronics & IoT Developer",
+        "summary": "Hardware projects from circuit to physical prototype, combining electronics, firmware, 3D printing and software.",
+        "bullets": [
+          "Electronics Technician (ETB) and Electrical Technician in progress (CPET)",
+          "Projects with ESP32, LoRa/LoRaWAN and my own circuit boards",
+          "Livestock tracker with ESP32 and LoRa sensors (personal project)",
+          "Access control with ESP32 and RFID",
+          "Electric motor controller",
+          "Machine that turns PET bottles into 3D printer filament",
+          "3D printing (FDM and resin) and drones"
+        ],
+        "stack": [
+          "ESP32",
+          "LoRaWAN",
+          "RFID",
+          "C++",
+          "PCB",
+          "3D printing",
+          "Drones"
         ]
       }
     ]

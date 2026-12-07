@@ -1,10 +1,10 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { FaLayerGroup, FaBrain } from 'react-icons/fa';
+import { FaLayerGroup, FaBrain, FaMicrochip } from 'react-icons/fa';
 import { RoleItem } from './types';
 import './Sections.css';
 
-const icons = [FaLayerGroup, FaBrain];
+const icons = [FaLayerGroup, FaBrain, FaMicrochip];
 
 const Roles: React.FC = () => {
   const { t } = useTranslation();
@@ -13,7 +13,7 @@ const Roles: React.FC = () => {
   return (
     <section id="roles" className="section">
       <h2 className="section__title">{t('roles.title')}</h2>
-      <div className="grid grid--2">
+      <div className="grid grid--3">
         {items.map((r, i) => {
           const Icon = icons[i % icons.length];
           return (
