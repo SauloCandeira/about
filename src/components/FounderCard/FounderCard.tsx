@@ -3,8 +3,6 @@
 import React from 'react';
 import './FounderCard.css';
 import img from '../../assets/SauloCandeira.jpg';
-import curriculo from '../../assets/curriculo-br.jpg';
-import resumeUSA from '../../assets/resume-usa.jpg';
 import { useTranslation } from 'react-i18next';
 
 interface Founder {
@@ -17,10 +15,11 @@ const FounderCard: React.FC<Founder> = ({ linkedin, github, resume }) => {
     const { t, i18n } = useTranslation();
 
     // Determina o arquivo de currículo com base no idioma
-    const resumeFile =
-        i18n.language === 'en'
-            ? resumeUSA
-            :  curriculo;
+    const resumeFile = `${import.meta.env.BASE_URL}${
+        i18n.language === 'pt'
+            ? 'curriculo-saulo-candeira-pt.pdf'
+            : 'resume-saulo-candeira-en.pdf'
+    }`;
 
     return (
         <div className="founder-card">

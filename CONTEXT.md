@@ -138,8 +138,23 @@ Versões completas em `stories.md` (❓ arquivo ainda não está no repo).
 
 ## 7. Formação
 
+Fonte: currículos 2027 (PT e EN), confirmados um contra o outro.
+
 | Curso | Instituição | Período | Status |
 |---|---|---|---|
+| Bacharelado em Engenharia de Software | UniFCV | 2026–2028 | Cursando |
+| Tecnólogo em Análise e Desenvolvimento de Sistemas | Universidade Positivo | 2022–2024 | Concluído |
+| Tecnólogo em Gestão de Negócios Imobiliários | Estácio | 2019–2021 | Concluído |
+| Pós-graduação em Engenharia de Dados e IA | Focus | 2026–2027 | Cursando |
+| Pós-graduação em BI, Big Data e IA | Focus | 2026–2027 | Cursando |
+| Pós-graduação em Engenharia de Software | Focus | 2022 | Concluída |
+| Técnico em Eletrotécnica | CPET | 2027 | Previsto/cursando |
+| Técnico em Agrimensura | CPET | 2025–2026 | TCC apresentado em 09/11/2026 |
+| Técnico em Eletrônica | ETB – Escola Técnica de Brasília | 2024–2025 | Concluído |
+| Técnico em Contabilidade | Senac | 2021–2022 | Concluído |
+| Idiomas | — | — | Português nativo; inglês intermediário |
+
+---|---|---|---|
 | Bacharelado em Engenharia de Software | UniFCV | — | Em andamento |
 | Tecnólogo em Análise e Desenvolvimento de Sistemas | Universidade Positivo | 2022–2024 | Concluído |
 | Pós-graduação em Engenharia de Software | Universidade Focus | 2022 | Concluída |
@@ -185,7 +200,7 @@ Versões completas em `stories.md` (❓ arquivo ainda não está no repo).
 ## 10. Diagnóstico do repositório: o que está desatualizado ou falta
 
 ### Conteúdo
-1. Currículos (`curriculo-br.jpg`, `resume-usa.jpg`) são de 2024 e em imagem: sem G4F, PlanetGeo, OrkestrAI, Rola Depois, Agrimensura; ainda dizem "Developer Jr III" (não usar "júnior"). Trocar por PDF gerado a partir deste documento.
+1. ✅ Resolvido neste PR: os currículos de 2024 em imagem foram trocados pelos PDFs de 2027 (`public/curriculo-saulo-candeira-pt.pdf` e `public/resume-saulo-candeira-en.pdf`); o botão "Currículo" abre o PDF do idioma escolhido.
 2. Título e bio do site ("Desenvolvedor de Software e Eletrônica") não refletem o foco atual em software, dados, IA e geo.
 3. Não existe seção de Formação nem de TCC no site.
 4. Portfólio mostra HKTEC, IHK e Orange Eletrics (dois com links `example.com` e datas vencidas) e não mostra PlanetGeo, OrkestrAI nem Rola Depois.
@@ -195,7 +210,7 @@ Versões completas em `stories.md` (❓ arquivo ainda não está no repo).
 ### Técnico / SEO
 7. `README.md` ainda é o template do Vite.
 8. `index.html` sem meta description, Open Graph, schema.org `Person`, sitemap ou robots.txt; `lang="en"`.
-9. Idioma padrão do site é inglês: decidir conforme o público (clientes BR ou recrutadores dos EUA).
+9. Idioma padrão do site é inglês. O site é para BR e exterior: detectar o idioma do navegador (pt → PT, demais → EN).
 10. Deploy usa `actions/checkout@v2`, `setup-node@v1` e Node 16 (descontinuado).
 11. Componentes não usados com conteúdo fictício: `Courses`, `Marketplace`, `ProductCard`, `HeaderTwo`.
 12. Botões de relatório em `ProjectDetails` só disparam `alert()`; navegação do header comentada; sem analytics.
@@ -204,10 +219,28 @@ Versões completas em `stories.md` (❓ arquivo ainda não está no repo).
 
 ## 11. Perguntas em aberto para o Saulo
 
-1. **Público do site:** clientes brasileiros (PlanetGeo, desenvolvimento sob demanda) ou recrutadores dos EUA? Ou os dois, com PT e EN separados?
-2. Instituições e anos das duas pós em andamento e início do bacharelado na UniFCV.
-3. Técnico em Eletrônica (ETB) foi concluído? Diploma de Agrimensura já saiu?
-4. Manter Gestão de Negócios Imobiliários e os serviços imobiliários no site?
-5. Pode publicar o PDF do TCC e links do PlanetGeo, OrkestrAI e Rola Depois (site, demo, vídeo)?
-6. HKTEC, IHK e Orange Eletrics: remover ou atualizar?
-7. Contatos oficiais (e-mail, WhatsApp comercial, LinkedIn).
+**Decidido:** o site é para o público do Brasil e do exterior, em PT e EN, com os dois currículos.
+
+1. Os currículos dizem "Júnior"/"Junior", mas o perfil pede para nunca usar "júnior". Qual vale?
+2. O site diz Brasília; o perfil diz Valparaíso de Goiás. Usar "Brasília, DF" (como nos currículos)?
+3. Manter os serviços imobiliários e de eletrônica no site?
+4. Pode publicar o PDF do TCC e links do PlanetGeo, OrkestrAI e Rola Depois (site, demo, vídeo)?
+5. HKTEC, IHK e Orange Eletrics: remover ou atualizar?
+
+---
+
+## 12. Currículos 2027 (PT e EN)
+
+Arquivos: `public/curriculo-saulo-candeira-pt.pdf` e `public/resume-saulo-candeira-en.pdf`.
+
+Os dois têm o mesmo conteúdo (contato, habilidades, experiência, projetos, formação, idiomas), com estas diferenças:
+
+| Ponto | PT | EN |
+|---|---|---|
+| Objetivo no resumo | não tem | "Goal: to become a specialist in software, data and AI, building solutions that combine automation, IoT and artificial intelligence." |
+| Local | Brasília, DF · (61) 98137-4279 | Brasília, Brazil · +55 61 98137-4279 |
+
+Pontos que divergem do perfil (seção 1–6) e precisam de decisão:
+- Os dois currículos usam "Júnior"/"Junior" (G4F e Condomínio Dedicado); o perfil diz para nunca usar.
+- Os currículos citam C++, LoRaWAN, Parquet e R, que não aparecem no perfil. São fatos do próprio Saulo, então valem para o site.
+- Os currículos trazem Técnico em Eletrotécnica (CPET, 2027), que não está no perfil.
