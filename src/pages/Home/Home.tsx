@@ -8,6 +8,7 @@ import Experience from '../../components/Sections/Experience';
 import ProjectsShowcase from '../../components/Sections/ProjectsShowcase';
 import Skills from '../../components/Sections/Skills';
 import Education from '../../components/Sections/Education';
+import Academic from '../../components/Sections/Academic';
 import Services from '../../components/Services/Services';
 import About from '../../components/Sections/About';
 import Contact from '../../components/Sections/Contact';
@@ -30,6 +31,7 @@ const Home: React.FC = () => {
         <ProjectsShowcase />
         <Skills />
         <Education />
+        <Academic />
         <section id="services" className="section">
           <Services />
         </section>

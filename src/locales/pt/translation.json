@@ -89,7 +89,8 @@
     "services": "Serviços",
     "contact": "Contato",
     "skip": "Pular para o conteúdo",
-    "roles": "Atuação"
+    "roles": "Atuação",
+    "academic": "Acadêmico"
   },
   "experience": {
     "title": "Experiência",
@@ -356,13 +357,7 @@
           }
         ]
       }
-    ],
-    "tcc": {
-      "label": "TCC · Técnico em Agrimensura · CPET · 2026",
-      "title": "Fotogrametria com drone de baixo custo e GPS de navegação no levantamento preliminar de pequena propriedade rural: estudo de caso da Chácara 1-A",
-      "desc": "Avaliei o uso de um drone DJI Mini 2, de um GPS Garmin eTrex 20 e de ferramentas de geoprocessamento (AutoCAD, QGIS e WebODM) para representar uma chácara em Santo Antônio do Descoberto (GO). Com 170 fotos aéreas, gerei três ortomosaicos; no de 60 m (2,13 cm por pixel), os cinco alvos ficaram a 1,51 m–3,12 m das coordenadas registradas. O fluxo serviu para planejamento e representação preliminar, e o trabalho mostra o que ainda é preciso para comprovar precisão topográfica.",
-      "button": "Ver TCC (PDF)"
-    }
+    ]
   },
   "about": {
     "title": "Fora do código",
@@ -454,6 +449,34 @@
           "Impressão 3D",
           "Drones"
         ]
+      }
+    ]
+  },
+  "academic": {
+    "title": "Trabalhos acadêmicos",
+    "subtitle": "TCCs, artigos e projetos de pesquisa.",
+    "soon": "Em breve",
+    "items": [
+      {
+        "type": "TCC",
+        "meta": "Técnico em Agrimensura · CPET · 2026",
+        "title": "Fotogrametria com drone de baixo custo e GPS de navegação no levantamento preliminar de pequena propriedade rural: estudo de caso da Chácara 1-A",
+        "desc": "Avaliei o uso de um drone DJI Mini 2, de um GPS Garmin eTrex 20 e de ferramentas de geoprocessamento (AutoCAD, QGIS e WebODM) para representar uma chácara em Santo Antônio do Descoberto (GO). Com 170 fotos aéreas, gerei três ortomosaicos; no de 60 m (2,13 cm por pixel), os cinco alvos ficaram a 1,51 m–3,12 m das coordenadas registradas. O fluxo serviu para planejamento e representação preliminar, e o trabalho mostra o que ainda é preciso para comprovar precisão topográfica.",
+        "pdf": "tcc-agrimensura-saulo-candeira.pdf",
+        "button": "Ver TCC (PDF)",
+        "keywords": [
+          "Fotogrametria",
+          "Drone",
+          "Agrimensura",
+          "Ortomosaico",
+          "QGIS"
+        ]
+      },
+      {
+        "type": "Pré-projeto de mestrado",
+        "meta": "Em preparação",
+        "title": "Pré-projeto de mestrado",
+        "desc": "O pré-projeto será publicado aqui em breve."
       }
     ]
   }
