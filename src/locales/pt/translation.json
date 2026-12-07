@@ -387,6 +387,7 @@
         "summary": "Produtos de IA com usuários reais: RAG, agentes e integrações MCP com ChatGPT e Claude.",
         "bullets": [
           "Plugin MCP que leva o PlanetGeo para dentro do ChatGPT e do Claude, em produção num cliente",
+          "Implantação no cliente, no estilo Forward Deployed Engineer: produto instalado no servidor do cliente e integrado ao fluxo da equipe",
           "Agentes e workflows com LangGraph (OrkestrAI)",
           "RAG com busca híbrida: vetorial, texto em português e grafo",
           "Grafo de conhecimento em Neo4j com ~53 mil nós e ~112 mil relações",
