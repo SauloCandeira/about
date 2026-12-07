@@ -1,31 +1,25 @@
 import React from 'react';
-import './Header.css'; // Arquivo de estilos
-// import { useTranslation } from 'react-i18next';
-import LanguageSwitcher from '../LanguageSwitcher/LanguageSwitcher'; // Importa o componente LanguageSwitcher
+import './Header.css';
+import { useTranslation } from 'react-i18next';
+import LanguageSwitcher from '../LanguageSwitcher/LanguageSwitcher';
 
 const Header: React.FC = () => {
-
-  // const { t } = useTranslation();
+  const { t } = useTranslation();
+  const links = ['experience', 'projects', 'education', 'services', 'contact'];
 
   return (
     <header className="header">
-      <div className="header__text">
-      <LanguageSwitcher />
-      </div>
-
-      {/* <nav className="header__nav">
+      <a href="#top" className="header__text">Saulo Candeira</a>
+      <nav className="header__nav" aria-label="Menu">
         <ul className="header__nav-list">
-          <li className="header__nav-item">
-            <a href="/" className="header__nav-link">Sobre</a>
-          </li>
-          <li className="header__nav-item">
-            <a href="/about" className="header__nav-link">Serviços</a>
-          </li>
-          <li className="header__nav-item">
-            <a href="/services" className="header__nav-link">Portifolio</a>
-          </li>
+          {links.map((id) => (
+            <li key={id} className="header__nav-item">
+              <a href={`#${id}`} className="header__nav-link">{t(`nav.${id}`)}</a>
+            </li>
+          ))}
         </ul>
-      </nav> */}
+      </nav>
+      <LanguageSwitcher />
     </header>
   );
 };
