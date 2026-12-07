@@ -40,7 +40,9 @@
       "vehicleMaintenance": "Manutenção de Veículos Elétricos",
       "vehicleMaintenanceDesc": "Serviços de manutenção para todos os tipos de veículos elétricos.",
       "lithiumBatteryRecovery": "Recuperação de Baterias de Lítio",
-      "lithiumBatteryRecoveryDesc": "Recuperação e recondicionamento de baterias de lítio para aumentar a vida útil."
+      "lithiumBatteryRecoveryDesc": "Recuperação e recondicionamento de baterias de lítio para aumentar a vida útil.",
+      "solarEnergy": "Energia Solar",
+      "solarEnergyDesc": "Sistemas de energia elétrica solar com painéis e baterias, do dimensionamento à montagem."
     },
     "prototyping": {
       "drawing3d": "Desenho 3D",
@@ -439,6 +441,7 @@
           "Controle de acesso com ESP32 e RFID",
           "Controladora de motores elétricos",
           "Máquina que transforma garrafa PET em filamento para impressão 3D",
+          "Sistemas de energia solar com painéis e baterias",
           "Impressão 3D (FDM e resina) e drones"
         ],
         "stack": [
@@ -447,6 +450,7 @@
           "RFID",
           "C++",
           "PCB",
+          "Energia solar",
           "Impressão 3D",
           "Drones"
         ]
