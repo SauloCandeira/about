@@ -140,3 +140,81 @@
 .role-card__head h3 { margin: 0; font-size: 1.2rem; color: var(--header-bg); }
 .role-card__summary { font-weight: 600; color: #333 !important; margin-bottom: 12px !important; }
 .role-card__list { margin: 0; padding-left: 18px; color: #444; line-height: 1.6; }
+
+/* Carrossel de projetos */
+.carousel { position: relative; }
+.carousel__track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 6px 4px 18px;
+  scrollbar-width: thin;
+}
+.carousel__item {
+  flex: 0 0 calc((100% - 40px) / 3);
+  scroll-snap-align: start;
+}
+.carousel__btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 50%;
+  border: none;
+  background: var(--header-bg);
+  color: var(--accent);
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.carousel__btn--prev { left: -21px; }
+.carousel__btn--next { right: -21px; }
+.carousel__btn:hover { background: var(--primary); color: #fff; }
+
+.project-card--archived { position: relative; overflow: hidden; }
+.project-card--archived__content { filter: blur(2px) grayscale(0.6); opacity: 0.45; transition: filter 0.3s, opacity 0.3s; }
+.project-card--archived:hover .project-card--archived__content { filter: none; opacity: 0.85; }
+.project-card--archived__label {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--header-bg);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.project-card__logo { width: 64px; height: 64px; object-fit: cover; border-radius: 10px; }
+
+/* Botão do TCC */
+.tcc__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.tcc__button:hover { background: #0062cc; }
+
+@media (max-width: 900px) {
+  .carousel__item { flex-basis: calc((100% - 20px) / 2); }
+}
+@media (max-width: 600px) {
+  .carousel__item { flex-basis: 85%; }
+  .carousel__btn--prev { left: -8px; }
+  .carousel__btn--next { right: -8px; }
+}

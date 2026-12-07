@@ -174,6 +174,26 @@
           "DuckDB"
         ]
       }
+    ],
+    "archivedLabel": "Earlier project",
+    "prev": "Previous project in carousel",
+    "next": "Next project in carousel",
+    "archived": [
+      {
+        "name": "HKTEC",
+        "tag": "Software as a Service",
+        "desc": "Earlier software-as-a-service project."
+      },
+      {
+        "name": "IHK",
+        "tag": "Crowdfunding platform",
+        "desc": "Earlier crowdfunding platform project."
+      },
+      {
+        "name": "Orange Eletrics",
+        "tag": "Mobility",
+        "desc": "Earlier electric mobility project."
+      }
     ]
   },
   "skills": {
@@ -338,7 +358,8 @@
     "tcc": {
       "label": "Final thesis · Surveying Technician · CPET · 2026",
       "title": "Low-cost drone photogrammetry and navigation GPS in the preliminary survey of a small rural property: a case study of Chácara 1-A",
-      "desc": "I evaluated a DJI Mini 2 drone, a Garmin eTrex 20 GPS receiver and geospatial tools (AutoCAD, QGIS and WebODM) to map a small property in Santo Antônio do Descoberto, Goiás. From 170 aerial photos I produced three orthomosaics; on the 60 m one (2.13 cm per pixel), the five targets were 1.51 m to 3.12 m from the recorded coordinates. The workflow supported planning and a preliminary representation, and the study shows what is still needed to prove topographic accuracy."
+      "desc": "I evaluated a DJI Mini 2 drone, a Garmin eTrex 20 GPS receiver and geospatial tools (AutoCAD, QGIS and WebODM) to map a small property in Santo Antônio do Descoberto, Goiás. From 170 aerial photos I produced three orthomosaics; on the 60 m one (2.13 cm per pixel), the five targets were 1.51 m to 3.12 m from the recorded coordinates. The workflow supported planning and a preliminary representation, and the study shows what is still needed to prove topographic accuracy.",
+      "button": "View thesis (PDF, Portuguese)"
     }
   },
   "about": {
