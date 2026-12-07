@@ -474,9 +474,18 @@
       },
       {
         "type": "Pré-projeto de mestrado",
-        "meta": "Em preparação",
-        "title": "Pré-projeto de mestrado",
-        "desc": "O pré-projeto será publicado aqui em breve."
+        "meta": "PPCA-UnB · Mestrado Profissional · Edital 01/2026",
+        "title": "Orquestração Humano-IA no Desenvolvimento de Software: OrkestrAI",
+        "desc": "Pré-projeto submetido ao Programa de Pós-Graduação em Computação Aplicada da UnB (linha de Engenharia de Software, ênfase em IA e interação humano-computador). Propõe o OrkestrAI, uma arquitetura cognitiva que integra sistemas multiagentes, recuperação híbrida (vetorial, lexical e grafos de conhecimento), memória organizacional em múltiplos níveis e supervisão Human-in-the-Loop com avaliação LLM-as-a-Judge. A pesquisa segue em desenvolvimento contínuo no OrkestrAI.",
+        "pdf": "pre-projeto-mestrado-orkestrai-saulo-candeira.pdf",
+        "button": "Ver pré-projeto (PDF)",
+        "keywords": [
+          "Multiagentes",
+          "RAG híbrido",
+          "Grafos de conhecimento",
+          "Human-in-the-Loop",
+          "LLM-as-a-Judge"
+        ]
       }
     ]
   }

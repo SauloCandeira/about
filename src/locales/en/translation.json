@@ -474,9 +474,18 @@
       },
       {
         "type": "Master's pre-project",
-        "meta": "In preparation",
-        "title": "Master's research pre-project",
-        "desc": "The pre-project will be published here soon."
+        "meta": "PPCA-UnB · Professional Master's · Call 01/2026",
+        "title": "Human-AI Orchestration in Software Development: OrkestrAI",
+        "desc": "Pre-project submitted to the Graduate Program in Applied Computing at the University of Brasília (Software Engineering track, with emphasis on AI and human-computer interaction). It proposes OrkestrAI, a cognitive architecture that combines multi-agent systems, hybrid retrieval (vector, lexical and knowledge graphs), multi-level organizational memory and Human-in-the-Loop supervision with LLM-as-a-Judge evaluation. The research continues as ongoing work in OrkestrAI.",
+        "pdf": "pre-projeto-mestrado-orkestrai-saulo-candeira.pdf",
+        "button": "View pre-project (PDF, Portuguese)",
+        "keywords": [
+          "Multi-agent systems",
+          "Hybrid RAG",
+          "Knowledge graphs",
+          "Human-in-the-Loop",
+          "LLM-as-a-Judge"
+        ]
       }
     ]
   }
