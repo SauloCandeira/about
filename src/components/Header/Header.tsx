@@ -5,7 +5,7 @@ import LanguageSwitcher from '../LanguageSwitcher/LanguageSwitcher';
 
 const Header: React.FC = () => {
   const { t } = useTranslation();
-  const links = ['roles', 'experience', 'projects', 'education', 'services', 'contact'];
+  const links = ['roles', 'experience', 'projects', 'education', 'academic', 'services', 'contact'];
 
   return (
     <header className="header">

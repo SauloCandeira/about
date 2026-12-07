@@ -89,7 +89,8 @@
     "services": "Services",
     "contact": "Contact",
     "skip": "Skip to content",
-    "roles": "What I do"
+    "roles": "What I do",
+    "academic": "Academic"
   },
   "experience": {
     "title": "Experience",
@@ -356,13 +357,7 @@
           }
         ]
       }
-    ],
-    "tcc": {
-      "label": "Final thesis · Surveying Technician · CPET · 2026",
-      "title": "Low-cost drone photogrammetry and navigation GPS in the preliminary survey of a small rural property: a case study of Chácara 1-A",
-      "desc": "I evaluated a DJI Mini 2 drone, a Garmin eTrex 20 GPS receiver and geospatial tools (AutoCAD, QGIS and WebODM) to map a small property in Santo Antônio do Descoberto, Goiás. From 170 aerial photos I produced three orthomosaics; on the 60 m one (2.13 cm per pixel), the five targets were 1.51 m to 3.12 m from the recorded coordinates. The workflow supported planning and a preliminary representation, and the study shows what is still needed to prove topographic accuracy.",
-      "button": "View thesis (PDF, Portuguese)"
-    }
+    ]
   },
   "about": {
     "title": "Beyond code",
@@ -453,6 +448,43 @@
           "Solar energy",
           "3D printing",
           "Drones"
+        ]
+      }
+    ]
+  },
+  "academic": {
+    "title": "Academic work",
+    "subtitle": "Theses, articles and research projects.",
+    "soon": "Coming soon",
+    "items": [
+      {
+        "type": "Final thesis",
+        "meta": "Surveying Technician · CPET · 2026",
+        "title": "Low-cost drone photogrammetry and navigation GPS in the preliminary survey of a small rural property: a case study of Chácara 1-A",
+        "desc": "I evaluated a DJI Mini 2 drone, a Garmin eTrex 20 GPS receiver and geospatial tools (AutoCAD, QGIS and WebODM) to map a small property in Santo Antônio do Descoberto, Goiás. From 170 aerial photos I produced three orthomosaics; on the 60 m one (2.13 cm per pixel), the five targets were 1.51 m to 3.12 m from the recorded coordinates. The workflow supported planning and a preliminary representation, and the study shows what is still needed to prove topographic accuracy.",
+        "pdf": "tcc-agrimensura-saulo-candeira.pdf",
+        "button": "View thesis (PDF, Portuguese)",
+        "keywords": [
+          "Photogrammetry",
+          "Drone",
+          "Surveying",
+          "Orthomosaic",
+          "QGIS"
+        ]
+      },
+      {
+        "type": "Master's pre-project",
+        "meta": "PPCA-UnB · Professional Master's · Call 01/2026",
+        "title": "Human-AI Orchestration in Software Development: OrkestrAI",
+        "desc": "Pre-project submitted to the Graduate Program in Applied Computing at the University of Brasília (Software Engineering track, with emphasis on AI and human-computer interaction). It proposes OrkestrAI, a cognitive architecture that combines multi-agent systems, hybrid retrieval (vector, lexical and knowledge graphs), multi-level organizational memory and Human-in-the-Loop supervision with LLM-as-a-Judge evaluation. The research continues as ongoing work in OrkestrAI.",
+        "pdf": "pre-projeto-mestrado-orkestrai-saulo-candeira.pdf",
+        "button": "View pre-project (PDF, Portuguese)",
+        "keywords": [
+          "Multi-agent systems",
+          "Hybrid RAG",
+          "Knowledge graphs",
+          "Human-in-the-Loop",
+          "LLM-as-a-Judge"
         ]
       }
     ]

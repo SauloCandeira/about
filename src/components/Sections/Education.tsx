@@ -1,6 +1,5 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { FaGraduationCap, FaFilePdf } from 'react-icons/fa';
 import { EducationGroup } from './types';
 import './Sections.css';
 
@@ -29,23 +28,6 @@ const Education: React.FC = () => {
           </div>
         ))}
       </div>
-
-      <article className="card-box tcc">
-        <div className="tcc__icon" aria-hidden="true"><FaGraduationCap /></div>
-        <div>
-          <p className="tcc__label">{t('education.tcc.label')}</p>
-          <h3>{t('education.tcc.title')}</h3>
-          <p>{t('education.tcc.desc')}</p>
-          <a
-            className="tcc__button"
-            href={`${import.meta.env.BASE_URL}tcc-agrimensura-saulo-candeira.pdf`}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <FaFilePdf aria-hidden="true" /> {t('education.tcc.button')}
-          </a>
-        </div>
-      </article>
     </section>
   );
 };
