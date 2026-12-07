@@ -488,5 +488,120 @@
         ]
       }
     ]
+  },
+  "hire": {
+    "pageTitle": "Contratar Saulo Candeira · Sistemas, IA e IoT",
+    "kicker": "Freelancer · Software, IA e IoT",
+    "title": "Sistemas, automações com IA e projetos IoT para o seu negócio",
+    "subtitle": "Sou Saulo Candeira, Full Stack Developer & AI Engineer com mais de 6 anos de experiência. Eu desenvolvo, publico e acompanho a solução até ela funcionar no dia a dia da sua equipe.",
+    "ctaPrimary": "Pedir orçamento no WhatsApp",
+    "ctaSecondary": "Ver portfólio",
+    "badge": "Orçamento sem compromisso",
+    "offersTitle": "Como posso ajudar",
+    "deliverLabel": "O que entrego",
+    "idealLabel": "Ideal para",
+    "offerCta": "Quero esse",
+    "offers": [
+      {
+        "key": "software",
+        "name": "Sites e sistemas",
+        "items": [
+          "Sites e landing pages",
+          "Sistemas web e painéis administrativos",
+          "Apps para Android e iOS",
+          "APIs e integrações entre sistemas",
+          "Banco de dados e relatórios"
+        ],
+        "ideal": "Empresas que precisam digitalizar processos ou sair das planilhas."
+      },
+      {
+        "key": "ai",
+        "name": "Automação e IA",
+        "items": [
+          "Assistentes que respondem com base nos seus documentos (RAG)",
+          "Integração do seu sistema ao ChatGPT e ao Claude (MCP)",
+          "Automação de tarefas repetitivas",
+          "Dashboards e análise de dados",
+          "IA rodando localmente, quando os dados não podem sair da empresa"
+        ],
+        "ideal": "Equipes que perdem horas com trabalho manual."
+      },
+      {
+        "key": "iot",
+        "name": "Eletrônica, IoT e energia solar",
+        "items": [
+          "Protótipos com ESP32, LoRa e sensores",
+          "Rastreamento e monitoramento remoto",
+          "Controle de acesso com RFID",
+          "Sistemas de energia solar com painéis e baterias",
+          "Peças e protótipos em impressão 3D"
+        ],
+        "ideal": "Quem quer tirar uma ideia de hardware do papel."
+      }
+    ],
+    "proofTitle": "Resultado real",
+    "caseLabel": "Caso PlanetGeo",
+    "caseHeadline": "De horas para minutos",
+    "caseText": "Criei o PlanetGeo, que gera mapas ambientais e análises de sobreposição fundiária a partir de uma conversa no ChatGPT ou no Claude. Uma consultoria ambiental usa em produção no próprio servidor: um mapa que levava horas de trabalho manual agora sai em minutos.",
+    "stats": [
+      {
+        "value": "6+",
+        "label": "anos de experiência"
+      },
+      {
+        "value": "Gov e empresas",
+        "label": "sistemas em produção"
+      },
+      {
+        "value": "IA em produção",
+        "label": "produto licenciado para cliente"
+      }
+    ],
+    "processTitle": "Como funciona",
+    "steps": [
+      {
+        "name": "Conversa",
+        "desc": "Você me conta o problema. Sem custo."
+      },
+      {
+        "name": "Proposta",
+        "desc": "Escopo, prazo e valor por escrito."
+      },
+      {
+        "name": "Entregas em etapas",
+        "desc": "Você acompanha e valida cada parte."
+      },
+      {
+        "name": "Publicação e suporte",
+        "desc": "Coloco no ar e ajusto o que for preciso."
+      }
+    ],
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Quanto custa?",
+        "a": "Depende do escopo. Depois da conversa, envio uma proposta por escrito com escopo, prazo e valor, sem compromisso."
+      },
+      {
+        "q": "Você atende remoto?",
+        "a": "Sim. Software e IA são 100% remotos, para o Brasil e o exterior, em português ou inglês. Projetos de eletrônica e energia solar são combinados caso a caso."
+      },
+      {
+        "q": "Quanto tempo leva?",
+        "a": "O prazo vem na proposta. O trabalho é entregue em etapas, então você vê resultado desde o início."
+      }
+    ],
+    "formTitle": "Peça seu orçamento",
+    "formText": "Preencha e envie. A mensagem abre no WhatsApp, pronta para mandar.",
+    "formName": "Seu nome",
+    "formService": "Tipo de projeto",
+    "formMessage": "Conte rapidamente o que você precisa",
+    "formSubmit": "Enviar pelo WhatsApp",
+    "formOther": "Outro / ainda não sei",
+    "waIntro": "Olá, Saulo! Vim pela página de serviços do seu site.",
+    "waName": "Nome",
+    "waService": "Projeto",
+    "waMessage": "Detalhes",
+    "back": "Voltar ao portfólio"
   }
 }

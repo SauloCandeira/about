@@ -3,13 +3,16 @@ import './Header.css';
 import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from '../LanguageSwitcher/LanguageSwitcher';
 
-const Header: React.FC = () => {
+interface HeaderProps { minimal?: boolean }
+
+const Header: React.FC<HeaderProps> = ({ minimal = false }) => {
   const { t } = useTranslation();
   const links = ['roles', 'experience', 'projects', 'education', 'academic', 'services', 'contact'];
 
   return (
     <header className="header">
-      <a href="#top" className="header__text">Saulo Candeira</a>
+      <a href={minimal ? import.meta.env.BASE_URL : '#top'} className="header__text">Saulo Candeira</a>
+      {!minimal && (
       <nav className="header__nav" aria-label="Menu">
         <ul className="header__nav-list">
           {links.map((id) => (
@@ -19,6 +22,7 @@ const Header: React.FC = () => {
           ))}
         </ul>
       </nav>
+      )}
       <LanguageSwitcher />
     </header>
   );

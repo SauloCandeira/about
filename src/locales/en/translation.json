@@ -488,5 +488,120 @@
         ]
       }
     ]
+  },
+  "hire": {
+    "pageTitle": "Hire Saulo Candeira · Software, AI and IoT",
+    "kicker": "Freelancer · Software, AI and IoT",
+    "title": "Software, AI automation and IoT projects for your business",
+    "subtitle": "I'm Saulo Candeira, a Full Stack Developer & AI Engineer with 6+ years of experience. I build, ship and support the solution until it works in your team's daily routine.",
+    "ctaPrimary": "Get a quote on WhatsApp",
+    "ctaSecondary": "See portfolio",
+    "badge": "Free, no-commitment quote",
+    "offersTitle": "How I can help",
+    "deliverLabel": "What I deliver",
+    "idealLabel": "Ideal for",
+    "offerCta": "I want this",
+    "offers": [
+      {
+        "key": "software",
+        "name": "Websites and systems",
+        "items": [
+          "Websites and landing pages",
+          "Web systems and admin dashboards",
+          "Android and iOS apps",
+          "APIs and system integrations",
+          "Databases and reports"
+        ],
+        "ideal": "Companies that need to digitize processes or move off spreadsheets."
+      },
+      {
+        "key": "ai",
+        "name": "Automation and AI",
+        "items": [
+          "Assistants that answer from your own documents (RAG)",
+          "Connecting your system to ChatGPT and Claude (MCP)",
+          "Automating repetitive tasks",
+          "Dashboards and data analysis",
+          "AI running locally when data can't leave the company"
+        ],
+        "ideal": "Teams losing hours to manual work."
+      },
+      {
+        "key": "iot",
+        "name": "Electronics, IoT and solar energy",
+        "items": [
+          "Prototypes with ESP32, LoRa and sensors",
+          "Remote tracking and monitoring",
+          "RFID access control",
+          "Solar power systems with panels and batteries",
+          "3D-printed parts and prototypes"
+        ],
+        "ideal": "Anyone who wants to turn a hardware idea into reality."
+      }
+    ],
+    "proofTitle": "Real results",
+    "caseLabel": "PlanetGeo case",
+    "caseHeadline": "From hours to minutes",
+    "caseText": "I built PlanetGeo, which generates environmental maps and land-registry overlap analysis from a conversation in ChatGPT or Claude. An environmental consulting firm runs it in production on its own server: a map that took hours of manual work now takes minutes.",
+    "stats": [
+      {
+        "value": "6+",
+        "label": "years of experience"
+      },
+      {
+        "value": "Gov and companies",
+        "label": "systems in production"
+      },
+      {
+        "value": "AI in production",
+        "label": "product licensed to a client"
+      }
+    ],
+    "processTitle": "How it works",
+    "steps": [
+      {
+        "name": "Conversation",
+        "desc": "Tell me about the problem. Free."
+      },
+      {
+        "name": "Proposal",
+        "desc": "Scope, timeline and price in writing."
+      },
+      {
+        "name": "Staged delivery",
+        "desc": "You follow and validate each part."
+      },
+      {
+        "name": "Launch and support",
+        "desc": "I ship it and adjust what's needed."
+      }
+    ],
+    "faqTitle": "FAQ",
+    "faq": [
+      {
+        "q": "How much does it cost?",
+        "a": "It depends on the scope. After our conversation I send a written proposal with scope, timeline and price, with no commitment."
+      },
+      {
+        "q": "Do you work remotely?",
+        "a": "Yes. Software and AI work is 100% remote, for Brazil and abroad, in Portuguese or English. Electronics and solar projects are arranged case by case."
+      },
+      {
+        "q": "How long does it take?",
+        "a": "The timeline is in the proposal. Work is delivered in stages, so you see results from the start."
+      }
+    ],
+    "formTitle": "Request a quote",
+    "formText": "Fill in and send. The message opens in WhatsApp, ready to go.",
+    "formName": "Your name",
+    "formService": "Project type",
+    "formMessage": "Briefly describe what you need",
+    "formSubmit": "Send via WhatsApp",
+    "formOther": "Other / not sure yet",
+    "waIntro": "Hi Saulo! I came from the services page on your website.",
+    "waName": "Name",
+    "waService": "Project",
+    "waMessage": "Details",
+    "back": "Back to portfolio"
   }
 }
