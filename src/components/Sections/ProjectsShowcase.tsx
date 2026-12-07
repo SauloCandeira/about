@@ -8,7 +8,7 @@ import orangeLogo from '../../assets/orange-logo.jpeg';
 import './Sections.css';
 
 const icons = [FaGlobeAmericas, FaProjectDiagram, FaBookOpen];
-// Mesma ordem de projects.archived nas traduções: HKTEC, IHK, Orange Eletrics
+// Projetos em desenvolvimento. Mesma ordem de projects.archived nas traduções: HKTEC, IHK, Orange Eletrics
 const archivedImages = [htmLogo, hkLogo, orangeLogo];
 
 interface ArchivedItem { name: string; tag: string; desc: string }

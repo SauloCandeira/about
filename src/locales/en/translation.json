@@ -175,24 +175,24 @@
         ]
       }
     ],
-    "archivedLabel": "Earlier project",
+    "archivedLabel": "In development",
     "prev": "Previous project in carousel",
     "next": "Next project in carousel",
     "archived": [
       {
         "name": "HKTEC",
         "tag": "Software as a Service",
-        "desc": "Earlier software-as-a-service project."
+        "desc": "Software-as-a-service project, in development."
       },
       {
         "name": "IHK",
         "tag": "Crowdfunding platform",
-        "desc": "Earlier crowdfunding platform project."
+        "desc": "Crowdfunding platform, in development."
       },
       {
         "name": "Orange Eletrics",
         "tag": "Mobility",
-        "desc": "Earlier electric mobility project."
+        "desc": "Electric mobility project, in development."
       }
     ]
   },
