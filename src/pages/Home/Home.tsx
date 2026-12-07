@@ -3,6 +3,7 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import Header from '../../components/Header/Header';
 import FounderCard from '../../components/FounderCard/FounderCard';
+import Roles from '../../components/Sections/Roles';
 import Experience from '../../components/Sections/Experience';
 import ProjectsShowcase from '../../components/Sections/ProjectsShowcase';
 import Skills from '../../components/Sections/Skills';
@@ -24,6 +25,7 @@ const Home: React.FC = () => {
 
       <main id="main" className="home__main">
         <FounderCard />
+        <Roles />
         <Experience />
         <ProjectsShowcase />
         <Skills />

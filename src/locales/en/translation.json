@@ -1,7 +1,7 @@
 {
   "founderCard": {
     "name": "Saulo Candeira",
-    "position": "Full Stack Developer · Software, Data and AI",
+    "position": "Full Stack Developer & AI Engineer",
     "location": "Brasília, Brazil · GMT-3 · can work U.S. hours",
     "description": "Full stack developer with 6+ years of experience, including internships. I work with Python, C#/.NET, PHP/Laravel, Angular, React and PostgreSQL, and I build AI products with LLMs, RAG, agents and MCP. Today I build government systems at G4F, 100% remote, and I run my own products, such as PlanetGeo.",
     "highlights": [
@@ -86,7 +86,8 @@
     "education": "Education",
     "services": "Services",
     "contact": "Contact",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "roles": "What I do"
   },
   "experience": {
     "title": "Experience",
@@ -351,5 +352,60 @@
     "whatsapp": "WhatsApp",
     "linkedin": "LinkedIn",
     "github": "GitHub"
+  },
+  "roles": {
+    "title": "What I do",
+    "items": [
+      {
+        "name": "Full Stack Developer",
+        "summary": "End-to-end web and mobile systems, from database to interface, in production for government and companies.",
+        "bullets": [
+          "Back end with C#/.NET, PHP/Laravel, Python (FastAPI, Flask), NestJS and Node.js",
+          "Front end and mobile with Angular, React, React Native, Ionic and Flutter",
+          "REST APIs and microservices on AWS (SQS, Lambda) with PostgreSQL and SQL Server",
+          "Legacy upgrade to PHP 8, query optimization and SQL reports",
+          "Sensitive data security: encrypted fields, policies, least privilege",
+          "Docker, CI/CD with GitHub Actions, Nginx and my own Linux VPS"
+        ],
+        "stack": [
+          "C#",
+          ".NET",
+          "PHP",
+          "Laravel",
+          "Python",
+          "TypeScript",
+          "Angular",
+          "React",
+          "React Native",
+          "PostgreSQL",
+          "AWS",
+          "Docker"
+        ]
+      },
+      {
+        "name": "AI Engineer",
+        "summary": "AI products with real users: RAG, agents and MCP integrations with ChatGPT and Claude.",
+        "bullets": [
+          "MCP plugin that brings PlanetGeo into ChatGPT and Claude, in production at a client",
+          "Agents and workflows with LangGraph (OrkestrAI)",
+          "RAG with hybrid search: vector, Portuguese full text and graph",
+          "Knowledge graph in Neo4j with ~53k nodes and ~112k relationships",
+          "Embeddings pipeline: 52k vectors generated without affecting the site",
+          "Data and geo: pandas, ETL, DuckDB, Sentinel-2, NDVI, PyQGIS, GDAL"
+        ],
+        "stack": [
+          "LLMs",
+          "RAG",
+          "Embeddings",
+          "LangGraph",
+          "MCP",
+          "Neo4j",
+          "FastAPI",
+          "pandas",
+          "DuckDB",
+          "Sentinel-2"
+        ]
+      }
+    ]
   }
 }
