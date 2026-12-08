@@ -14,7 +14,7 @@ Documento-base para a landing page / portfólio. É a **fonte única da verdade*
 
 - **Nome:** Saulo Luiz Silva Candeira (nome público: Saulo Candeira), brasileiro, 27 anos.
 - **Local:** Valparaíso de Goiás, ao lado de Brasília. Fuso GMT-3, disponível também no horário dos EUA.
-- **Profissão:** Desenvolvedor Full Stack, cerca de 6 anos de experiência (incluindo estágios). Hoje 100% remoto na G4F.
+- **Profissão:** Desenvolvedor Full Stack, cerca de 6 anos de experiência. Hoje 100% remoto na G4F.
 - **Inglês:** intermediário. Lê e escreve muito bem; a conversação melhora a cada dia.
 - **Objetivo de carreira:** crescer como engenheiro em software, dados e IA, em produtos com usuários reais, numa posição de longo prazo com um time dos EUA.
 - **Jeito de trabalhar:** mão na massa. Gosta de testar e ver resultado real.
